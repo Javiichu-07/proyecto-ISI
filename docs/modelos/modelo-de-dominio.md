@@ -8,7 +8,23 @@ Al crear el modelo a partir de esta plantilla, actualiza esta tabla con la versi
 
 ## 1 Propósito y alcance
 
-Indica las áreas ya representadas, las partes todavía pendientes y los límites del análisis. Conserva este documento y amplíalo conforme avance el modelo.
+Este documento recoge el modelo conceptual de dominio de **Proyecto Simbiosis** a partir del [acta de acuerdos sobre la información del dominio](../captura/acta-acuerdos-informacion-dominio.md).
+
+**Vistas construidas:**
+
+- **Gestión de usuarios** (apartado 3.1): cubre identidad y cuenta, perfiles y participación, relaciones de cuidado, acreditación profesional y aprobación/administración de cuentas, conforme a los apartados 2 y 9.1 del acta.
+- **Gestión de recetas** (apartado 3.2): cubre recetas e ingredientes, autoría y validación, y comentarios y valoraciones, conforme a los apartados 3 y 9.2 del acta.
+
+**Vistas pendientes:**
+
+- **Foro** (apartado 3.3)
+- **Gestión de datos de salud** (apartado 3.4)
+- **Gestión de publicaciones de salud** (apartado 3.5)
+- **Moderación de contenidos** (apartado 3.6)
+- **Guía interactiva** (apartado 3.7)
+- **Organización en paquetes** (apartado 3.8)
+
+**Límites del análisis:** el alcance actual es parcial; conserva las áreas no modeladas como pendientes y mantiene aplazados los aspectos recogidos en los apartados 9.1 y 9.2 del acta (solicitudes pendientes y relaciones finalizadas, detalle de documentación profesional, plazos de conservación y condiciones detalladas de activación, suspensión, expulsión y eliminación; así como la eliminación de cuentas de cuidadores y nutricionistas en recetas, el historial de ediciones, categorías y etiquetas, estadísticas y calculadora nutricional).
 
 ## 2 Fuentes y convenciones
 
@@ -22,11 +38,15 @@ Exporta cada vista trabajada a PNG en `docs/modelos/imagenes/` y añade aquí su
 
 ### 3.1 Gestión de usuarios
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-usuarios.png`. Fuente principal: acta §2 y acuerdos del apartado 9.
+![Gestión de usuarios](imagenes/clases-dominio-gestion-usuarios.png)
+
+Fuente principal: acta §2 y acuerdos del apartado 9.1.
 
 ### 3.2 Gestión de recetas
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-recetas.png`. Fuente principal: acta §3 y acuerdos del apartado 9.
+![Gestión de recetas](imagenes/clases-dominio-gestion-recetas.png)
+
+Fuente principal: acta §3 y acuerdos del apartado 9.2.
 
 ### 3.3 Foro
 
