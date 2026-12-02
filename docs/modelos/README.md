@@ -8,6 +8,7 @@ Modelos y diagramas propios del Proyecto Simbiosis (por ejemplo, modelos de domi
 | --- | --- |
 | [Plantilla del modelo de casos de uso](plantilla-modelo-casos-de-uso.md) | Estructura e instrucciones reutilizables, que se conservan sin cumplimentar. |
 | [Modelo de casos de uso](modelo-casos-de-uso.md) | Documento de trabajo acumulado que incorpora los resultados revisados de E1 y E2. |
+| [Modelo de dominio](modelo-de-dominio.md) | Documento de trabajo del modelo conceptual de dominio basado en el acta de acuerdos sobre la información del dominio. |
 
 Cada modelo nuevo debe añadirse a esta carpeta en Markdown (o como diagrama embebido en Markdown) y listarse en la tabla anterior.
 
